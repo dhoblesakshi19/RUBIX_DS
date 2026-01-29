@@ -1,0 +1,10 @@
+com/example/newsanalyzer/scraper/NewsScraper.class
+com/example/newsanalyzer/nlp/KeywordExtractor.class
+com/example/newsanalyzer/service/NewsService.class
+com/example/newsanalyzer/NewsanalyzerApplication.class
+com/example/newsanalyzer/model/NewsResponse.class
+com/example/newsanalyzer/model/SentimentResult.class
+com/example/newsanalyzer/controller/NewsController.class
+com/example/newsanalyzer/model/NewsArticle.class
+com/example/newsanalyzer/nlp/TextSummarizer.class
+com/example/newsanalyzer/nlp/SentimentAnalyzer.class

@@ -1,0 +1,10 @@
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/NewsanalyzerApplication.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/controller/NewsController.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/model/NewsArticle.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/model/NewsResponse.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/model/SentimentResult.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/nlp/KeywordExtractor.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/nlp/SentimentAnalyzer.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/nlp/TextSummarizer.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/scraper/NewsScraper.java
+/Users/saurabhdhoble/Desktop/NEWS_MAIN_RUBIX/newsanalyzer/src/main/java/com/example/newsanalyzer/service/NewsService.java
